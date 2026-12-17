@@ -1,0 +1,17 @@
+name = "oeis_a005777"
+defaultTargets = ["OMAStatements", "Proof", "Check"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "OMAStatements"
+globs = ["OMAStatements.+"]
+
+[[lean_lib]]
+name = "Proof"
+
+[[lean_lib]]
+name = "Check"
